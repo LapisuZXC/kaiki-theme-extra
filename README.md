@@ -1,0 +1,36 @@
+# kaiki-theme-extra
+
+Optional fan themes for [KaikiDE](https://github.com/LapisuZXC/KaikiDE). They are
+not part of a clean install; import them when you want them:
+
+```sh
+kaiki theme import https://github.com/LapisuZXC/kaiki-theme-extra
+```
+
+| Theme | id | Cursor |
+|---|---|---|
+| Hatsune Miku · 01 | `miku` | `miku-cursor-linux` |
+| Kasane Teto · 0401 | `kasane-teto` | `kasane-teto-cursor-linux` |
+| Red Priest · Iron | `red-priest` | Bibata-Modern-Classic |
+
+Remove one with `kaiki theme delete <id>`; it takes only the files that theme brought.
+
+## Layout
+
+Each top-level directory is one theme bundle: `theme.json` plus `wallpapers/`,
+`emblems/` and, when the theme has its own, `cursors/<name>/`.
+
+## Art
+
+Fan art and character art belong to their authors and rights holders. Nothing
+here is offered under a license by this repository, and none of it ships with
+KaikiDE. If you own a piece and want it removed, open an issue and it will be.
+Sources are recorded below as they are found; "unknown" means not traced yet.
+
+| Files | Source |
+|---|---|
+| `miku/wallpapers/*`, `miku/emblems/*` | unknown |
+| `miku/cursors/miku-cursor-linux` | unknown |
+| `kasane-teto/wallpapers/*`, `kasane-teto/emblems/*` | unknown |
+| `kasane-teto/cursors/kasane-teto-cursor-linux` | unknown |
+| `red-priest/wallpapers/*`, `red-priest/emblems/*` | unknown |

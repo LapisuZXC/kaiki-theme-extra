@@ -1,0 +1,33 @@
+{
+  "order": 50,
+  "short": "TT-A",
+  "label": "Kasane Teto · 0401",
+  "icon_glyph": "󰋋",
+  "cursor": "kasane-teto-cursor-linux",
+  "cursor_size": 32,
+  "icon_themes": [
+    "Tela-circle-pink-dark",
+    "Tela-circle-red-dark",
+    "Papirus-Dark"
+  ],
+  "colors": {
+    "bg0": "#110c0f",
+    "bg1": "#1b1318",
+    "bg2": "#291d24",
+    "border_in": "#45303c",
+    "fg0": "#f7eef0",
+    "fg1": "#c7b0b8",
+    "muted": "#8a707a",
+    "accent1": "#f03e66",
+    "accent2": "#f0b86c",
+    "accent1_fg": "#110c0f",
+    "ok": "#68c996",
+    "warn": "#f0b86c",
+    "err": "#ff4d6d",
+    "info": "#78aef0",
+    "purple": "#cf87e8"
+  },
+  "id": "kasane-teto",
+  "emblem": "emblems/kasane-teto.png",
+  "wallpaper_dir": "wallpapers/kasane-teto"
+}

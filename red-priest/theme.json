@@ -1,0 +1,52 @@
+{
+  "id": "red-priest",
+  "order": 60,
+  "short": "RP-C",
+  "label": "Red Priest · Iron",
+  "icon_glyph": "󰓥",
+  "wallpaper_dir": "wallpapers/red-priest",
+  "default_wallpaper": "04-annular-eclipse.jpg",
+  "emblem": "emblems/red-priest.png",
+  "cursor": "Bibata-Modern-Classic",
+  "cursor_size": 24,
+  "icon_themes": [
+    "Tela-circle-black-dark",
+    "Tela-circle-red-dark",
+    "Papirus-Dark"
+  ],
+  "colors": {
+    "bg0": "#101114",
+    "bg1": "#181a1f",
+    "bg2": "#23262e",
+    "border_in": "#363b47",
+    "fg0": "#e8eaef",
+    "fg1": "#a9b0bc",
+    "muted": "#727987",
+    "accent1": "#f54c49",
+    "accent2": "#c9cdd6",
+    "accent1_fg": "#101114",
+    "ok": "#6ec28e",
+    "warn": "#e5b567",
+    "err": "#ff5555",
+    "info": "#7aa2d6",
+    "purple": "#b58bd6"
+  },
+  "ansi": [
+    "#1d2026",
+    "#f54c49",
+    "#6ec28e",
+    "#e5b567",
+    "#7aa2d6",
+    "#b58bd6",
+    "#64b8b8",
+    "#d6dae2",
+    "#525866",
+    "#ff6b68",
+    "#8ed9aa",
+    "#f5ce89",
+    "#9cc0f0",
+    "#cda8eb",
+    "#86d4d4",
+    "#f5f7fa"
+  ]
+}

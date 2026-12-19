@@ -1,0 +1,52 @@
+{
+  "id": "miku",
+  "order": 40,
+  "short": "MK-B",
+  "label": "Hatsune Miku · 01",
+  "icon_glyph": "󰎈",
+  "wallpaper_dir": "wallpapers/miku",
+  "default_wallpaper": "01-miku-treble-clef.png",
+  "emblem": "emblems/miku.png",
+  "cursor": "miku-cursor-linux",
+  "cursor_size": 32,
+  "icon_themes": [
+    "Tela-circle-blue-dark",
+    "Tela-circle-dracula-dark",
+    "Papirus-Dark"
+  ],
+  "colors": {
+    "bg0": "#0a0d16",
+    "bg1": "#111626",
+    "bg2": "#1b2238",
+    "border_in": "#2f3b5e",
+    "fg0": "#edf7ff",
+    "fg1": "#a2b8d4",
+    "muted": "#677c9e",
+    "accent1": "#4ff0e5",
+    "accent2": "#ff4fa3",
+    "accent1_fg": "#081214",
+    "ok": "#50e3a4",
+    "warn": "#ffd166",
+    "err": "#ff5277",
+    "info": "#69b8ff",
+    "purple": "#c58aff"
+  },
+  "ansi": [
+    "#171e33",
+    "#ff4fa3",
+    "#4ff0e5",
+    "#ffd166",
+    "#5eaaff",
+    "#c58aff",
+    "#67e8f9",
+    "#dcebf7",
+    "#4d5c82",
+    "#ff7ab8",
+    "#85faf1",
+    "#ffe299",
+    "#8cc4ff",
+    "#d9b0ff",
+    "#9df2fc",
+    "#ffffff"
+  ]
+}
