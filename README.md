@@ -18,7 +18,8 @@ Remove one with `kaiki theme delete <id>`; it takes only the files that theme br
 ## Layout
 
 Each top-level directory is one theme bundle: `theme.json` plus `wallpapers/`,
-`emblems/` and, when the theme has its own, `cursors/<name>/`.
+`emblems/` and, when the theme has its own, `cursors/<name>/` and a fastfetch logo in
+`logos/`.
 
 ## Art
 
@@ -31,6 +32,7 @@ Sources are recorded below as they are found; "unknown" means not traced yet.
 |---|---|
 | `miku/wallpapers/*`, `miku/emblems/*` | unknown |
 | `miku/cursors/miku-cursor-linux` | unknown |
+| `miku/logos/miku.png` | niwako, [pixiv 81983812](https://www.pixiv.net/artworks/81983812); background removed and cropped |
 | `kasane-teto/wallpapers/*`, `kasane-teto/emblems/*` | unknown |
 | `kasane-teto/cursors/kasane-teto-cursor-linux` | unknown |
 | `red-priest/wallpapers/*`, `red-priest/emblems/*` | unknown |
