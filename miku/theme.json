@@ -7,6 +7,10 @@
   "wallpaper_dir": "wallpapers/miku",
   "default_wallpaper": "01-miku-treble-clef.png",
   "emblem": "emblems/miku.png",
+  "fastfetch": {
+    "logo": "miku.png",
+    "width": 22
+  },
   "cursor": "miku-cursor-linux",
   "cursor_size": 32,
   "icon_themes": [
