@@ -29,5 +29,9 @@
   },
   "id": "kasane-teto",
   "emblem": "emblems/kasane-teto.png",
+  "fastfetch": {
+    "logo": "kasane-teto.png",
+    "width": 22
+  },
   "wallpaper_dir": "wallpapers/kasane-teto"
 }

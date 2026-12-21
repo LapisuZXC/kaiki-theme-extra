@@ -7,6 +7,11 @@
   "wallpaper_dir": "wallpapers/red-priest",
   "default_wallpaper": "04-annular-eclipse.jpg",
   "emblem": "emblems/red-priest.png",
+  "fastfetch": {
+    "logo": "red-priest.png",
+    "width": 22,
+    "tint": true
+  },
   "cursor": "Bibata-Modern-Classic",
   "cursor_size": 24,
   "icon_themes": [
