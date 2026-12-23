@@ -1,0 +1,24 @@
+-- Python tooling. Inactive until this file is renamed to lang-python.lua:
+-- language toolchains are a personal choice, so the pack does not turn one on.
+-- The extra's plugins are not pinned in lazy-lock.json; the first start after
+-- the rename adds them.
+return {
+
+  { import = "lazyvim.plugins.extras.lang.python" },
+
+  {
+    "nvim-treesitter/nvim-treesitter",
+    opts = function(_, opts)
+      opts.ensure_installed = opts.ensure_installed or {}
+      vim.list_extend(opts.ensure_installed, { "python" })
+    end,
+  },
+
+  {
+    "mason-org/mason.nvim",
+    opts = function(_, opts)
+      opts.ensure_installed = opts.ensure_installed or {}
+      vim.list_extend(opts.ensure_installed, { "ruff", "python-lsp-server", "pyright", "black" })
+    end,
+  },
+}
