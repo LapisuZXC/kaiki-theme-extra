@@ -1,0 +1,7 @@
+{
+  "version": 2,
+  "name": "kaiki-nvim",
+  "description": "LazyVim config with KaikiDE colors",
+  "pack_version": "0.1.0",
+  "homepage": "https://github.com/LapisuZXC/kaiki-theme-extra"
+}

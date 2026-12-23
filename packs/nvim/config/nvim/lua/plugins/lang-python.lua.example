@@ -1,0 +1,25 @@
+-- Python tooling. Inactive until you do both:
+--   1. rename this file to lang-python.lua;
+--   2. turn on LazyVim's Python extra: run :LazyExtras and press x on
+--      lang.python (it is recorded in lazyvim.json).
+-- Language toolchains are a personal choice, so the pack does not turn one on.
+-- The extra's plugins are not pinned in lazy-lock.json; the first start after
+-- that adds them.
+return {
+
+  {
+    "nvim-treesitter/nvim-treesitter",
+    opts = function(_, opts)
+      opts.ensure_installed = opts.ensure_installed or {}
+      vim.list_extend(opts.ensure_installed, { "python" })
+    end,
+  },
+
+  {
+    "mason-org/mason.nvim",
+    opts = function(_, opts)
+      opts.ensure_installed = opts.ensure_installed or {}
+      vim.list_extend(opts.ensure_installed, { "ruff", "python-lsp-server", "pyright", "black" })
+    end,
+  },
+}
