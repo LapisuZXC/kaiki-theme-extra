@@ -36,6 +36,11 @@ every `kaiki theme switch`, and running Neovim instances pick the new colors up.
 Run `kaiki theme switch` once after applying the pack; until then Neovim starts
 with LazyVim's default colorscheme.
 
+`kaiki pack apply` says the same in its plan and after the apply
+(`Note from the pack: …`, the `notes` of `pack.json`), on a KaikiDE that has
+pack notes. One from before them applies the pack just the same and prints no
+note, so the step above is still yours to remember.
+
 ### Python
 
 `lua/plugins/lang-python.lua.example` adds `ruff`, `pyright`,

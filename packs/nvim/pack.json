@@ -3,5 +3,8 @@
   "name": "kaiki-nvim",
   "description": "LazyVim config with KaikiDE colors",
   "pack_version": "0.1.0",
-  "homepage": "https://github.com/LapisuZXC/kaiki-theme-extra"
+  "homepage": "https://github.com/LapisuZXC/kaiki-theme-extra",
+  "notes": [
+    "Run `kaiki theme switch` once so Neovim gets the KaikiDE colors; until then it starts with LazyVim's default colorscheme."
+  ]
 }
