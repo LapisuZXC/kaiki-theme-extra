@@ -23,29 +23,42 @@ protocol, as fcitx5 recommends.
 
 ### Packages
 
-- `extra`: `fcitx5-im` (a group: `fcitx5`, `fcitx5-configtool`, `fcitx5-gtk`,
-  `fcitx5-qt`), `fcitx5-mozc`, `noto-fonts-cjk`, `tesseract`,
-  `tesseract-data-jpn`, `tesseract-data-jpn_vert`, `foliate` (e-books).
-- AUR: `mcomix` (manga and comics).
+| From | Packages | For |
+|---|---|---|
+| `extra` (`packages/pkg_user.lst`) | `fcitx5-im` (a group: `fcitx5`, `fcitx5-configtool`, `fcitx5-gtk`, `fcitx5-qt`), `fcitx5-mozc` | input |
+| `extra` (`packages/pkg_user.lst`) | `noto-fonts-cjk` | fonts |
+| `extra` (`packages/pkg_user.lst`) | `tesseract`, `tesseract-data-jpn`, `tesseract-data-jpn_vert` | screen OCR |
+| `extra` (`packages/pkg_user.lst`) | `foliate` | e-books |
+| AUR (`packages/pkg_aur.lst`) | `mcomix` | manga and comics |
+| KaikiDE's base, already installed | `grim`, `slurp`, `wl-clipboard`, `libnotify` (`notify-send`) | used by the OCR binds |
 
-The OCR binds also use `grim`, `slurp`, `wl-clipboard` and `libnotify`, which
-KaikiDE already depends on. The readers get no config from this pack.
+The readers get no config from this pack.
+
+To install them:
+
+- `kaiki pack apply` adds the pack's lists to `~/.config/kaiki/pkg_user.lst`
+  and prints one `pacman` line and one AUR line to run yourself.
+- With KaikiDE ≥ the next release, running KaikiDE's `scripts/install.sh` again
+  installs everything in `~/.config/kaiki/pkg_user.lst`.
 
 Until the packages are installed the session is not broken: the binds and the
 fcitx5 autostart raise a notification that names the missing program.
 
-### Keybinds
+### Keys
 
 | Keys | Action |
 |---|---|
-| `SUPER + O` | OCR a screen area, horizontal text (`tesseract -l jpn --psm 6`) |
-| `SUPER + SHIFT + O` | OCR a screen area, vertical text (`tesseract -l jpn_vert --psm 5`) |
+| `SUPER + J` | OCR a screen area, horizontal text (`tesseract -l jpn --psm 6`) |
+| `SUPER + SHIFT + J` | OCR a screen area, vertical text (`tesseract -l jpn_vert --psm 5`) |
 
 Select the area; the recognized text goes to the clipboard and into a
-notification, with spaces and line breaks removed. A cancelled selection or an empty result leaves the clipboard as
-it was. Both binds show in the keybind reference (`SUPER + /`) under
-"Japanese". They need `SUPER + O` to be free in your config; KaikiDE's own
-keybinds do not use it.
+notification, with spaces and line breaks removed. A cancelled selection or an
+empty result leaves the clipboard as it was. Both binds show in the keybind
+reference (`SUPER + /`) under "Japanese".
+
+KaikiDE's default keybinds put "toggle split" on `SUPER + J`; this is being
+changed in the KaikiDE core. Until then, or if you have your own `SUPER + J`
+bind, both actions run on one key press: remove one of the two binds.
 
 ## Good to know
 

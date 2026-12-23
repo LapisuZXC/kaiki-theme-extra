@@ -4,7 +4,7 @@ fcitx5-im
 fcitx5-mozc
 # Fonts
 noto-fonts-cjk
-# Screen OCR (SUPER + O, SUPER + SHIFT + O)
+# Screen OCR (SUPER + J, SUPER + SHIFT + J)
 tesseract
 tesseract-data-jpn
 tesseract-data-jpn_vert
