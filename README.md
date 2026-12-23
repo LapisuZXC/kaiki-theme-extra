@@ -29,7 +29,7 @@ kaiki pack apply --pack=<name> https://github.com/LapisuZXC/kaiki-theme-extra
 
 | Pack | `--pack=` | What it brings |
 |---|---|---|
-| [kaiki-jp](packs/jp/README.md) | `jp` | Japanese input (fcitx5 + Mozc), CJK fonts, screen OCR on `SUPER + O`, readers |
+| [kaiki-jp](packs/jp/README.md) | `jp` | Japanese input (fcitx5 + Mozc), CJK fonts, screen OCR on `SUPER + J`, readers |
 | [kaiki-nvim](packs/nvim/README.md) | `nvim` | LazyVim config that follows the KaikiDE theme |
 
 `kaiki pack apply` prints its plan and asks before writing; `--dry-run` only
