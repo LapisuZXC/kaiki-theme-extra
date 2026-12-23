@@ -1,10 +1,11 @@
--- Python tooling. Inactive until this file is renamed to lang-python.lua:
--- language toolchains are a personal choice, so the pack does not turn one on.
+-- Python tooling. Inactive until you do both:
+--   1. rename this file to lang-python.lua;
+--   2. turn on LazyVim's Python extra: run :LazyExtras and press x on
+--      lang.python (it is recorded in lazyvim.json).
+-- Language toolchains are a personal choice, so the pack does not turn one on.
 -- The extra's plugins are not pinned in lazy-lock.json; the first start after
--- the rename adds them.
+-- that adds them.
 return {
-
-  { import = "lazyvim.plugins.extras.lang.python" },
 
   {
     "nvim-treesitter/nvim-treesitter",

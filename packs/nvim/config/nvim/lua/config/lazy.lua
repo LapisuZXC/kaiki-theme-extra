@@ -1,3 +1,5 @@
+-- From LazyVim/starter (Apache-2.0, see LICENSE), changed for kaiki-nvim:
+-- install.colorscheme tries "kaiki", which `kaiki theme switch` generates.
 local lazypath = vim.fn.stdpath("data") .. "/lazy/lazy.nvim"
 if not (vim.uv or vim.loop).fs_stat(lazypath) then
   local lazyrepo = "https://github.com/folke/lazy.nvim.git"

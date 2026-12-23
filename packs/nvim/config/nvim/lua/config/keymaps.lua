@@ -13,7 +13,8 @@ end
 
 -- Looks an image up by name or relative path: next to the file, then in the cwd
 local function resolve_image(name, buf_path)
-  name = vim.fn.expand(name)
+  -- Not vim.fn.expand(): it would also expand %, # and wildcards in the name.
+  name = vim.fs.normalize(name)
   if name:sub(1, 1) == "/" then
     return vim.uv.fs_stat(name) and name or nil
   end

@@ -1,9 +1,9 @@
 -- The colorscheme is not set here: `kaiki theme switch` generates
 -- colors/kaiki.lua and lua/plugins/z_kaiki.lua, which selects it.
+-- LazyVim extras (the Snacks picker, JSON) are turned on in lazyvim.json, the
+-- file :LazyExtras edits: imported from here they would load after this folder,
+-- and LazyVim warns about that order on every start.
 return {
-
-  -- Snacks picker
-  { import = "lazyvim.plugins.extras.editor.snacks_picker" },
 
   -- Telescope
   {
@@ -62,9 +62,6 @@ return {
       },
     },
   },
-
-  -- JSON extras
-  { import = "lazyvim.plugins.extras.lang.json" },
 
   -- Mason
   {

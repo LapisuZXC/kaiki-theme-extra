@@ -42,7 +42,7 @@ fcitx5 autostart raise a notification that names the missing program.
 | `SUPER + SHIFT + O` | OCR a screen area, vertical text (`tesseract -l jpn_vert --psm 5`) |
 
 Select the area; the recognized text goes to the clipboard and into a
-notification. A cancelled selection or an empty result leaves the clipboard as
+notification, with spaces and line breaks removed. A cancelled selection or an empty result leaves the clipboard as
 it was. Both binds show in the keybind reference (`SUPER + /`) under
 "Japanese". They need `SUPER + O` to be free in your config; KaikiDE's own
 keybinds do not use it.
@@ -61,6 +61,10 @@ keybinds do not use it.
 - **Language menu.** Once fcitx5 runs, `kaiki lang` and the bar's language
   button list Mozc next to your keyboard layouts. Other layouts stay in
   Hyprland's `kb_layout`; the pack does not set it.
+- **Chromium and Electron apps** running natively on Wayland take input
+  from fcitx5 only with `--enable-wayland-ime` (see
+  [Using Fcitx 5 on Wayland](https://fcitx-im.org/wiki/Using_Fcitx_5_on_Wayland));
+  the pack does not change their flags.
 - **Log out and in** after applying: the environment variables and the fcitx5
   autostart take effect at session start.
 - The fcitx5 candidate window is not themed yet.
