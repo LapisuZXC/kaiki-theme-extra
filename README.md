@@ -1,7 +1,9 @@
 # kaiki-theme-extra
 
-Optional fan themes for [KaikiDE](https://github.com/LapisuZXC/KaikiDE). They are
-not part of a clean install; import them when you want them:
+Optional fan themes and add-on packs for [KaikiDE](https://github.com/LapisuZXC/KaikiDE).
+They are not part of a clean install; take what you want.
+
+## Themes
 
 ```sh
 kaiki theme import https://github.com/LapisuZXC/kaiki-theme-extra
@@ -15,16 +17,39 @@ kaiki theme import https://github.com/LapisuZXC/kaiki-theme-extra
 
 Remove one with `kaiki theme delete <id>`; it takes only the files that theme brought.
 
+## Packs
+
+Add-on packs bring settings for one purpose: an app's config, a Hyprland file
+of the pack's own, and a list of packages. They need KaikiDE 0.3 or newer.
+
+```sh
+kaiki pack list https://github.com/LapisuZXC/kaiki-theme-extra
+kaiki pack apply --pack=<name> https://github.com/LapisuZXC/kaiki-theme-extra
+```
+
+| Pack | `--pack=` | What it brings |
+|---|---|---|
+| [kaiki-jp](packs/jp/README.md) | `jp` | Japanese input (fcitx5 + Mozc), CJK fonts, screen OCR on `SUPER + O`, readers |
+| [kaiki-nvim](packs/nvim/README.md) | `nvim` | LazyVim config that follows the KaikiDE theme |
+
+`kaiki pack apply` prints its plan and asks before writing; `--dry-run` only
+prints the plan. It never installs packages: it lists them with the command to
+copy. A config directory that already holds your own files is skipped, and
+`kaiki deploy rollback` undoes the last apply. Each pack's README records where
+its files come from and their licenses.
+
 ## Layout
 
-Each top-level directory is one theme bundle: `theme.json` plus `wallpapers/`,
-`emblems/` and, when the theme has its own, `cursors/<name>/` and a fastfetch logo in
-`logos/`.
+Each top-level directory except `packs/` is one theme bundle: `theme.json` plus
+`wallpapers/`, `emblems/` and, when the theme has its own, `cursors/<name>/` and a
+fastfetch logo in `logos/`. Each `packs/<name>/` is one pack with its own
+`pack.json` ([pack format](https://github.com/LapisuZXC/KaikiDE/blob/main/docs/deploy.md#pack-format));
+`kaiki theme import` skips `packs/`.
 
 ## Art
 
-Fan art and character art belong to their authors and rights holders. Nothing
-here is offered under a license by this repository, and none of it ships with
+Fan art and character art in the theme bundles belong to their authors and rights holders. None
+of it is offered under a license by this repository, and none of it ships with
 KaikiDE. If you own a piece and want it removed, open an issue and it will be.
 Sources are recorded below as they are found; "unknown" means not traced yet.
 
