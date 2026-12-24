@@ -54,7 +54,8 @@ fcitx5 autostart raise a notification that names the missing program.
 Select the area; the recognized text goes to the clipboard and into a
 notification, with spaces and line breaks removed. A cancelled selection or an
 empty result leaves the clipboard as it was. Both binds show in the keybind
-reference (`SUPER + /`) under "Japanese".
+reference (`SUPER + /`) under "Japanese", with the mark 和 in the Kaiki style
+(KaikiDE 0.4.0 or newer; an older one shows the heading as "Japanese:和").
 
 KaikiDE's default keybinds put "toggle split" on `SUPER + J`; this is being
 changed in the KaikiDE core. Until then, or if you have your own `SUPER + J`
