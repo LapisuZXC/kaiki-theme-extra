@@ -35,5 +35,5 @@ local function ocr(lang, psm)
 		.. [[else notify-send -a kaiki "OCR" "No text recognized, clipboard unchanged"; fi]]
 end
 
-hl.bind("SUPER + J", hl.dsp.exec_cmd(ocr("jpn", 6)), { description = "[Japanese] OCR area (horizontal text)" })
-hl.bind("SUPER + SHIFT + J", hl.dsp.exec_cmd(ocr("jpn_vert", 5)), { description = "[Japanese] OCR area (vertical text)" })
+hl.bind("SUPER + J", hl.dsp.exec_cmd(ocr("jpn", 6)), { description = "[Japanese:日本] OCR area (horizontal text)" })
+hl.bind("SUPER + SHIFT + J", hl.dsp.exec_cmd(ocr("jpn_vert", 5)), { description = "[Japanese:日本] OCR area (vertical text)" })
