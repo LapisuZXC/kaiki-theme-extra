@@ -42,9 +42,19 @@ its files come from and their licenses.
 
 Each top-level directory except `packs/` is one theme bundle: `theme.json` plus
 `wallpapers/`, `emblems/` and, when the theme has its own, `cursors/<name>/` and a
-fastfetch logo in `logos/`. Each `packs/<name>/` is one pack with its own
+fastfetch logo in `logos/`, fonts in `fonts/` and their licenses in `licenses/`. Each `packs/<name>/` is one pack with its own
 `pack.json` ([pack format](https://github.com/LapisuZXC/KaikiDE/blob/main/docs/deploy.md#pack-format));
 `kaiki theme import` skips `packs/`.
+
+## Fonts
+
+| Files | Source | License |
+|---|---|---|
+| `miku/fonts/Monocraft*.ttf` | [Monocraft](https://github.com/IdreesInc/Monocraft) 4.2.1 by Idrees Hassan, a monospaced font in the style of Minecraft's, with Cyrillic; unmodified files | [OFL 1.1](miku/licenses/Monocraft-OFL.txt) |
+
+The theme uses it for the interface and the terminal. Icons and Japanese text
+come from the fonts KaikiDE uses anyway. To go back to another font:
+Settings → Fonts, or `kaiki theme fonts set`.
 
 ## Art
 

@@ -18,6 +18,10 @@
     "Tela-circle-dracula-dark",
     "Papirus-Dark"
   ],
+  "fonts": {
+    "ui": "Monocraft",
+    "mono": "Monocraft"
+  },
   "colors": {
     "bg0": "#0a0d16",
     "bg1": "#111626",
