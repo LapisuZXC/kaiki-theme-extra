@@ -1,8 +1,0 @@
-neovim
-# LazyVim needs these: plugin downloads, search, file finding, the git UI and
-# building treesitter parsers.
-git
-ripgrep
-fd
-lazygit
-tree-sitter-cli
