@@ -1,6 +1,6 @@
 # kaiki-theme-extra
 
-Optional fan themes and add-on packs for [KaikiDE](https://github.com/LapisuZXC/KaikiDE).
+Optional fan themes for [KaikiDE](https://github.com/LapisuZXC/KaikiDE).
 They are not part of a clean install; take what you want.
 
 ## Themes
@@ -17,34 +17,25 @@ kaiki theme import https://github.com/LapisuZXC/kaiki-theme-extra
 
 Remove one with `kaiki theme delete <id>`; it takes only the files that theme brought.
 
-## Packs
+The Japanese and Neovim packs that were here are in
+[kaiki-extra](https://github.com/LapisuZXC/kaiki-extra).
 
-Add-on packs bring settings for one purpose: an app's config, a Hyprland file
-of the pack's own, and a list of packages. They need KaikiDE 0.3 or newer.
+## Dependencies
 
-```sh
-kaiki pack list https://github.com/LapisuZXC/kaiki-theme-extra
-kaiki pack apply --pack=<name> https://github.com/LapisuZXC/kaiki-theme-extra
-```
+The themes need KaikiDE and nothing from the other repositories. Fonts and
+cursors come with the theme, except these, which are part of KaikiDE's base:
 
-| Pack | `--pack=` | What it brings |
-|---|---|---|
-| [kaiki-jp](packs/jp/README.md) | `jp` | Japanese input (fcitx5 + Mozc), CJK fonts, screen OCR on `SUPER + J`, readers |
-| [kaiki-nvim](packs/nvim/README.md) | `nvim` | LazyVim config that follows the KaikiDE theme |
-
-`kaiki pack apply` prints its plan and asks before writing; `--dry-run` only
-prints the plan. It never installs packages: it lists them with the command to
-copy. A config directory that already holds your own files is skipped, and
-`kaiki deploy rollback` undoes the last apply. Each pack's README records where
-its files come from and their licenses.
+| Theme | From KaikiDE's base |
+|---|---|
+| `miku` | `ttf-jetbrains-mono-nerd`, `noto-fonts-cjk` for icons and Japanese text |
+| `kasane-teto` | `ttf-jetbrains-mono-nerd`, `noto-fonts-cjk` |
+| `red-priest` | the same fonts, `bibata-cursor-theme` for its cursor |
 
 ## Layout
 
-Each top-level directory except `packs/` is one theme bundle: `theme.json` plus
+Each top-level directory is one theme bundle: `theme.json` plus
 `wallpapers/`, `emblems/` and, when the theme has its own, `cursors/<name>/` and a
-fastfetch logo in `logos/`, fonts in `fonts/` and their licenses in `licenses/`. Each `packs/<name>/` is one pack with its own
-`pack.json` ([pack format](https://github.com/LapisuZXC/KaikiDE/blob/main/docs/deploy.md#pack-format));
-`kaiki theme import` skips `packs/`.
+fastfetch logo in `logos/`, fonts in `fonts/` and their licenses in `licenses/`.
 
 ## Fonts
 
