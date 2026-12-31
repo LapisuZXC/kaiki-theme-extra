@@ -36,6 +36,8 @@ cursors come with the theme, except these, which are part of KaikiDE's base:
 Each top-level directory is one theme bundle: `theme.json` plus
 `wallpapers/`, `emblems/` and, when the theme has its own, `cursors/<name>/` and a
 fastfetch logo in `logos/`, fonts in `fonts/` and their licenses in `licenses/`.
+`reading` in `theme.json` is optional: colours for long texts, used by the reader of
+the Japanese pack and ignored without it.
 
 ## Fonts
 
