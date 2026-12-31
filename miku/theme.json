@@ -56,5 +56,12 @@
     "#d9b0ff",
     "#9df2fc",
     "#ffffff"
-  ]
+  ],
+  "reading": {
+    "text": "#f2faff",
+    "new": "#ff9ccb",
+    "learning": "#ffe08a",
+    "note": "#b4cbe6",
+    "due": "#3fc9c4"
+  }
 }
